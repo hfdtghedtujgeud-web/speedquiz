@@ -1,0 +1,93 @@
+:root {
+  /* Paper-inspired Academic Focus Palette */
+  --bg-canvas: #f8f7f4;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f2efe9;
+  --bg-hover: #ece8df;
+
+  --text-primary: #17202a;
+  --text-secondary: #4b5563;
+  --text-muted: #76808f;
+
+  --border-subtle: #e5e0d7;
+  --border-strong: #d0c8bc;
+
+  /* Brand Scholarly Cobalt-Teal */
+  --brand-primary: #1a5c78;
+  --brand-primary-hover: #144960;
+  --brand-soft: #e8f3f7;
+  --brand-border: #b6d7e4;
+
+  /* Semantic: Correct (Emerald) */
+  --correct-fg: #166534;
+  --correct-bg: #ecfdf5;
+  --correct-border: #86efac;
+  --correct-bar: #16a34a;
+
+  /* Semantic: Wrong Highlight (Mandatory Warm Orange System) */
+  --wrong-fg: #c2410c;
+  --wrong-accent: #f97316;
+  --wrong-bg: #fff7ed;
+  --wrong-bg-hover: #ffedd5;
+  --wrong-border: #fdba74;
+
+  /* Semantic: Warning / Draft */
+  --warn-fg: #92400e;
+  --warn-bg: #fefce8;
+  --warn-border: #fde047;
+
+  /* Typography */
+  --font-sans: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC',
+    'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Elevation & Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  --shadow-xs: 0 1px 2px rgba(23, 32, 42, 0.05);
+  --shadow-sm: 0 2px 8px rgba(23, 32, 42, 0.06);
+  --shadow-md: 0 10px 28px rgba(23, 32, 42, 0.09);
+
+  --transition-fast: 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}

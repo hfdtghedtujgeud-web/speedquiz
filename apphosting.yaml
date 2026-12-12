@@ -1,0 +1,22 @@
+# Firebase App Hosting configuration (Plan A)
+# 无需预填 AI API Key，SESSION_SECRET 与 CREDENTIALS_ENCRYPTION_KEY 首次启动自动随机生成
+runConfig:
+  cpu: 1
+  memoryMiB: 512
+  concurrency: 40
+  minInstances: 0
+  maxInstances: 2
+
+env:
+  - variable: NODE_ENV
+    value: production
+  - variable: DEV_LOCAL_MODE
+    value: "false"
+  # 以下 3 项也可在首次打开网站时的「网页开箱引导」里可视化填入；
+  # 如需容器冷重启后持久保留，可在 Firebase Console / Secret Manager 填入：
+  # - variable: ALLOWED_USER_EMAILS
+  #   value: "your-personal-email@gmail.com"
+  # - variable: GOOGLE_OAUTH_CLIENT_ID
+  #   secret: SPEEDQUIZ_GOOGLE_OAUTH_CLIENT_ID
+  # - variable: GOOGLE_OAUTH_CLIENT_SECRET
+  #   secret: SPEEDQUIZ_GOOGLE_OAUTH_CLIENT_SECRET
